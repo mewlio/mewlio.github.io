@@ -26,11 +26,11 @@
 
   <section class="card" id="ko" lang="ko">
     <h1>냥모네모 (Purr Squares) 개인정보 처리방침</h1>
-    <p class="muted">시행일: 2026년 11월 25일 · 개발자: Mewlio</p>
-    <p>「냥모네모」(이하 "게임")는 개발자가 이용자의 개인정보를 직접 수집하지 않습니다. 다만 게임에 들어 있는 Google의 서비스가 아래 3항(광고, AdMob)과 4항(순위, Google Play 게임즈)처럼 일부 정보를 수집합니다.</p>
+    <p class="muted">시행일: 2026년 11월 28일 · 개발자: Mewlio</p>
+    <p>「냥모네모」(이하 "게임")는 이용자가 누구인지 알 수 있는 개인정보를 수집하지 않습니다. 다만 게임에 들어 있는 Google의 서비스가 아래 3항(광고, AdMob), 4항(순위, Google Play 게임즈), 5항(오류 보고와 이용 통계, Firebase)처럼 일부 정보를 수집합니다.</p>
 
     <h2>1. 개발자가 수집하는 정보</h2>
-    <p>개발자는 이름, 이메일, 전화번호, 위치 등 어떤 개인정보도 수집하지 않으며, 게임에는 자체 회원가입이나 로그인 기능이 없습니다. (순위표는 Google Play 게임즈 계정을 사용합니다. 4항 참고)</p>
+    <p>개발자는 이름, 이메일, 전화번호, 정확한 위치 등 이용자가 누구인지 알 수 있는 정보를 수집하지 않으며, 게임에는 자체 회원가입이나 로그인 기능이 없습니다. (순위표는 Google Play 게임즈 계정을 사용합니다. 4항 참고) 게임을 고치고 다듬기 위해 이름 없는 오류 보고와 이용 통계만 받습니다(5항).</p>
 
     <h2>2. 기기에만 저장되는 정보</h2>
     <p>게임 진행을 이어 가기 위해 아래 정보를 <strong>이용자의 기기 안에만</strong> 저장합니다. 이 정보는 개발자에게 전송되지 않으며, 개발자도 볼 수 없습니다. 다만 휴대전화의 백업(Google 백업)이 켜져 있으면 Android가 이 기록을 이용자 본인의 Google 계정 백업에 함께 담아, 게임을 다시 설치하거나 새 휴대전화로 옮길 때 되살립니다.</p>
@@ -39,7 +39,7 @@
       <li>오늘의 퍼즐 기록, 오늘의 도전 기록 시간, 만난 고양이 친구, 출석 도장</li>
       <li>간식, 방 꾸미기, 친구 알바와 간식 주기 기록</li>
       <li>효과음·진동·언어·알림 설정</li>
-      <li>게임 안에서 생긴 최근 오류 기록(오류 내용과 시각). 설정의 "문의하기"로 메일을 쓸 때만 메일 본문에 들어가며, 보내기 전에 보거나 지울 수 있습니다.</li>
+      <li>게임 안에서 생긴 최근 오류 기록(오류 내용과 시각). 설정의 "문의하기"로 메일을 쓸 때 메일 본문에 들어가며, 보내기 전에 보거나 지울 수 있습니다. (같은 오류는 5항의 오류 보고로도 전송됩니다.)</li>
     </ul>
     <p>저녁 알림(그날의 손님을 알려 주는 알림)과 홈 화면 위젯도 기기 안에서만 만들어지며, 알림은 설정에서 언제든 끌 수 있습니다.</p>
     <p>게임을 지우거나 설정 화면의 "모든 기록 지우기"를 누르면 기기에서 함께 삭제됩니다. 본인 Google 계정에 남은 백업은 휴대전화의 Google 백업 설정에서 지울 수 있습니다.</p>
@@ -69,26 +69,35 @@
     </ul>
     <p>Google이 정보를 처리하는 방식은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>에서 볼 수 있습니다.</p>
 
-    <h2>5. 인터넷 사용과 제3자 제공</h2>
-    <p>게임은 광고를 불러오고 오늘의 도전 기록을 순위표에 올리기 위해서만 인터넷을 사용합니다. 인터넷이 없어도 게임은 그대로 즐길 수 있습니다. 위 3·4항의 Google 서비스 외에는 이용자의 정보를 제3자에게 제공하지 않습니다.</p>
+    <h2>5. 오류 보고와 이용 통계 (Google Firebase)</h2>
+    <p>게임의 오류를 고치고 난이도와 보상을 다듬기 위해 Google의 Firebase 서비스를 사용합니다.</p>
+    <ul>
+      <li><strong>오류 보고(Firebase Crashlytics)</strong>: 게임이 멈추거나 오류가 나면 오류 내용, 그때의 게임 화면 흐름, 기기 모델, Android 버전, 앱 버전, 설치마다 만들어지는 임의의 식별자를 보냅니다.</li>
+      <li><strong>이용 통계(Google Analytics for Firebase)</strong>: 앱 실행, 화면 이동, 레벨 클리어(어떤 레벨, 별, 힌트 수, 걸린 시간), 힌트 사용 방식, 보상형 광고 시청 여부 같은 게임 안의 행동과 기기 모델, 국가(IP 주소로 추정), 앱 인스턴스 ID를 보냅니다.</li>
+      <li><strong>원격 설정(Firebase Remote Config)</strong>: 힌트 값 같은 게임 안의 숫자를 업데이트 없이 조정하기 위해 설정값을 받아 옵니다. 이때 앱 인스턴스 ID가 함께 쓰입니다.</li>
+    </ul>
+    <p>이 정보에는 이름, 이메일, 전화번호, 게임 안에서 입력한 글이 들어가지 않으며, 개발자는 이것으로 이용자가 누구인지 알 수 없습니다. 광고 ID는 Firebase로 보내지 않습니다. 정보는 전송될 때 암호화(TLS)되고, Google의 서버에 저장되며, 통계는 Google 애널리틱스의 보관 기간(최대 14개월)이 지나면 삭제됩니다. Google이 정보를 처리하는 방식은 <a href="https://firebase.google.com/support/privacy">Firebase의 개인정보 보호 안내</a>와 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>에서 볼 수 있습니다. 앱을 지우면 더 이상 전송되지 않습니다.</p>
 
-    <h2>6. 아동의 개인정보</h2>
-    <p>게임은 만 13세 미만 어린이를 주 대상으로 하지 않으며, 개발자는 어떤 이용자의 개인정보도 직접 수집하지 않습니다.</p>
+    <h2>6. 인터넷 사용과 제3자 제공</h2>
+    <p>게임은 광고를 불러오고, 오늘의 도전 기록을 순위표에 올리고, 오류 보고와 이용 통계를 보내고 설정값을 받아 오기 위해서만 인터넷을 사용합니다. 인터넷이 없어도 게임은 그대로 즐길 수 있습니다. 위 3·4·5항의 Google 서비스 외에는 이용자의 정보를 제3자에게 제공하지 않습니다.</p>
 
-    <h2>7. 변경</h2>
+    <h2>7. 아동의 개인정보</h2>
+    <p>게임은 만 13세 미만 어린이를 주 대상으로 하지 않으며, 개발자는 어떤 이용자에게서도 누구인지 알 수 있는 개인정보를 수집하지 않습니다.</p>
+
+    <h2>8. 변경</h2>
     <p>이 방침이 바뀌면 이 페이지에 알립니다.</p>
 
-    <h2>8. 문의</h2>
+    <h2>9. 문의</h2>
     <p>개발자: Mewlio<br>문의: <a href="mailto:mewlio.studio@gmail.com">mewlio.studio@gmail.com</a></p>
   </section>
 
   <section class="card" id="en" lang="en">
     <h1>Purr Squares Privacy Policy</h1>
-    <p class="muted">Effective date: November 25, 2026 · Developer: Mewlio</p>
-    <p>The developer of Purr Squares (냥모네모 in Korean, にゃんしかく in Japanese, "the game") does not itself collect any personal information. Google services built into the game do collect some information: advertising (Google AdMob), described in section 3, and the ranking (Google Play Games), described in section 4.</p>
+    <p class="muted">Effective date: November 28, 2026 · Developer: Mewlio</p>
+    <p>The developer of Purr Squares (냥모네모 in Korean, にゃんしかく in Japanese, "the game") does not collect personal information that identifies you. Google services built into the game do collect some information: advertising (Google AdMob), described in section 3, the ranking (Google Play Games), described in section 4, and error reports and usage statistics (Firebase), described in section 5.</p>
 
     <h2>1. Information the developer collects</h2>
-    <p>The developer collects no personal information such as names, email addresses, phone numbers or locations. The game has no sign-up or log-in of its own (the ranking uses your Google Play Games account; see section 4).</p>
+    <p>The developer collects no information that identifies you, such as names, email addresses, phone numbers or precise locations. The game has no sign-up or log-in of its own (the ranking uses your Google Play Games account; see section 4). To fix and improve the game, the developer receives only anonymous error reports and usage statistics (section 5).</p>
 
     <h2>2. Information kept only on your device</h2>
     <p>To let you continue playing, the game stores the following <strong>only on your own device</strong>. It is never sent to the developer, and the developer cannot see it. If your phone's backup (Google backup) is on, though, Android includes it in your own Google account's backup, so it comes back when you reinstall the game or move to a new phone.</p>
@@ -97,7 +106,7 @@
       <li>Daily puzzle records, your Daily Challenge times, the cat friends you have met and your stamp card</li>
       <li>Treats, room decorations, part-time work and snacks given to friends</li>
       <li>Sound, vibration, language and reminder settings</li>
-      <li>Recent errors the game ran into (what went wrong and when). They go into a mail only when you write to us with "Contact us" in settings, and you can read or delete them before sending.</li>
+      <li>Recent errors the game ran into (what went wrong and when). They go into a mail when you write to us with "Contact us" in settings, and you can read or delete them before sending. (The same errors are also sent as error reports; see section 5.)</li>
     </ul>
     <p>The evening reminder (of the day's guest cat) and the home screen widget are also made on your device only; you can turn the reminder off in settings at any time.</p>
     <p>It is deleted from your device when you uninstall the game or tap "Erase all records" in its settings. A backup left in your Google account can be deleted in your phone's Google backup settings.</p>
@@ -127,26 +136,35 @@
     </ul>
     <p>How Google uses this information is explained in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-    <h2>5. Internet use and third parties</h2>
-    <p>The game uses the internet only to load ads and to send Daily Challenge times to the ranking, and can be played fully offline. Apart from the Google services described in sections 3 and 4, no user information is shared with third parties.</p>
+    <h2>5. Error reports and usage statistics (Google Firebase)</h2>
+    <p>To fix errors and to tune the difficulty and rewards, the game uses Google's Firebase services.</p>
+    <ul>
+      <li><strong>Error reports (Firebase Crashlytics)</strong>: when the game crashes or runs into an error, it sends what went wrong, the steps in the game just before, the device model, Android version, app version and a random identifier made for each installation.</li>
+      <li><strong>Usage statistics (Google Analytics for Firebase)</strong>: it sends in-game actions such as app launches, screens, levels cleared (which level, stars, hints and time taken), how hints were paid for and whether rewarded ads were watched, along with the device model, country (estimated from the IP address) and an app instance ID.</li>
+      <li><strong>Remote settings (Firebase Remote Config)</strong>: it fetches settings so that in-game numbers, such as the price of a hint, can be tuned without an update. The app instance ID is used for this.</li>
+    </ul>
+    <p>This information contains no names, email addresses, phone numbers or text you type in the game, and the developer cannot tell who you are from it. The advertising ID is not sent to Firebase. It is encrypted in transit (TLS) and stored on Google's servers; statistics are deleted after Google Analytics' retention period (at most 14 months). How Google handles it is explained in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Uninstalling the game stops it.</p>
 
-    <h2>6. Children's privacy</h2>
-    <p>The game is not primarily directed at children under 13, and the developer does not itself collect personal information from anyone.</p>
+    <h2>6. Internet use and third parties</h2>
+    <p>The game uses the internet only to load ads, to send Daily Challenge times to the ranking, and to send error reports and usage statistics and fetch settings, and can be played fully offline. Apart from the Google services described in sections 3, 4 and 5, no user information is shared with third parties.</p>
 
-    <h2>7. Changes</h2>
+    <h2>7. Children's privacy</h2>
+    <p>The game is not primarily directed at children under 13, and the developer does not collect information that identifies anyone.</p>
+
+    <h2>8. Changes</h2>
     <p>If this policy changes, the change will be posted on this page.</p>
 
-    <h2>8. Contact</h2>
+    <h2>9. Contact</h2>
     <p>Developer: Mewlio<br>Email: <a href="mailto:mewlio.studio@gmail.com">mewlio.studio@gmail.com</a></p>
   </section>
 
   <section class="card" id="ja" lang="ja">
     <h1>にゃんしかく プライバシーポリシー</h1>
-    <p class="muted">施行日：2026年11月25日 · 開発者：Mewlio</p>
-    <p>「にゃんしかく」（韓国語名「냥모네모」、英語名「Purr Squares」、以下「本ゲーム」）の開発者は、利用者の個人情報を自ら収集しません。ただし、本ゲームに組み込まれたGoogleのサービスが、第3条（広告：Google AdMob）および第4条（ランキング：Google Play ゲーム）のとおり一部の情報を収集します。</p>
+    <p class="muted">施行日：2026年11月28日 · 開発者：Mewlio</p>
+    <p>「にゃんしかく」（韓国語名「냥모네모」、英語名「Purr Squares」、以下「本ゲーム」）の開発者は、利用者を特定できる個人情報を収集しません。ただし、本ゲームに組み込まれたGoogleのサービスが、第3条（広告：Google AdMob）、第4条（ランキング：Google Play ゲーム）、第5条（エラー報告と利用統計：Firebase）のとおり一部の情報を収集します。</p>
 
     <h2>1. 開発者が収集する情報</h2>
-    <p>開発者は、氏名、メールアドレス、電話番号、位置情報などの個人情報を一切収集しません。本ゲームには独自の会員登録やログイン機能はありません。（ランキングはGoogle Play ゲームのアカウントを使用します。第4条参照）</p>
+    <p>開発者は、氏名、メールアドレス、電話番号、正確な位置情報など、利用者を特定できる情報を一切収集しません。本ゲームには独自の会員登録やログイン機能はありません。（ランキングはGoogle Play ゲームのアカウントを使用します。第4条参照）ゲームの修正と改善のため、匿名のエラー報告と利用統計のみを受け取ります（第5条）。</p>
 
     <h2>2. 端末内にのみ保存される情報</h2>
     <p>ゲームの進行を続けるため、以下の情報を<strong>利用者の端末内にのみ</strong>保存します。これらは開発者に送信されず、開発者も見ることができません。ただし、端末のバックアップ（Google バックアップ）がオンの場合、Android がこの記録を利用者ご本人の Google アカウントのバックアップに含め、再インストールや機種変更の際に復元します。</p>
@@ -155,7 +173,7 @@
       <li>今日のパズルの記録、今日のチャレンジのタイム、出会ったねこ友だち、スタンプカード</li>
       <li>おやつ、部屋の模様替え、アルバイトとおやつをあげた記録</li>
       <li>効果音・振動・言語・通知の設定</li>
-      <li>ゲーム内で起きた最近のエラーの記録（内容と日時）。設定の「お問い合わせ」からメールを書くときだけ本文に入り、送る前に確認・削除できます。</li>
+      <li>ゲーム内で起きた最近のエラーの記録（内容と日時）。設定の「お問い合わせ」からメールを書くときに本文に入り、送る前に確認・削除できます。（同じエラーは第5条のエラー報告としても送信されます。）</li>
     </ul>
     <p>夜のお知らせ（その日のお客さんを知らせる通知）とホーム画面ウィジェットも端末内でのみ作られ、通知は設定からいつでもオフにできます。</p>
     <p>本ゲームを削除するか、設定画面の「記録をすべて消す」を押すと、これらも端末から削除されます。ご本人の Google アカウントに残ったバックアップは、端末の Google バックアップ設定から削除できます。</p>
@@ -185,16 +203,25 @@
     </ul>
     <p>Googleによる情報の取り扱いは<a href="https://policies.google.com/privacy">Google プライバシー ポリシー</a>でご確認いただけます。</p>
 
-    <h2>5. インターネットの利用と第三者への提供</h2>
-    <p>本ゲームは、広告の読み込みと、今日のチャレンジのタイムをランキングに送信するためにのみインターネットを使用します。インターネットに接続していなくても、本ゲームはそのまま楽しめます。第3条・第4条のGoogleのサービスを除き、利用者の情報を第三者に提供することはありません。</p>
+    <h2>5. エラー報告と利用統計（Google Firebase）</h2>
+    <p>エラーの修正と、難易度や報酬の調整のため、GoogleのFirebaseサービスを使用します。</p>
+    <ul>
+      <li><strong>エラー報告（Firebase Crashlytics）</strong>：本ゲームが停止したりエラーが起きたりしたとき、エラーの内容、直前のゲーム内の流れ、端末の機種、Androidのバージョン、アプリのバージョン、インストールごとに作られるランダムな識別子を送信します。</li>
+      <li><strong>利用統計（Google Analytics for Firebase）</strong>：アプリの起動、画面の移動、レベルのクリア（どのレベルか、星、ヒントの数、かかった時間）、ヒントの使い方、リワード広告を見たかどうかなどのゲーム内の行動と、端末の機種、国（IPアドレスから推定）、アプリインスタンスIDを送信します。</li>
+      <li><strong>リモート設定（Firebase Remote Config）</strong>：ヒントの値段などゲーム内の数値をアップデートなしで調整するため、設定値を受け取ります。このときアプリインスタンスIDが使われます。</li>
+    </ul>
+    <p>これらの情報には、氏名、メールアドレス、電話番号、ゲーム内で入力した文字は含まれず、開発者はこれらから利用者が誰かを知ることはできません。広告IDはFirebaseに送信しません。情報は送信時に暗号化（TLS）され、Googleのサーバーに保存されます。統計はGoogle アナリティクスの保持期間（最長14か月）を過ぎると削除されます。Googleによる取り扱いは<a href="https://firebase.google.com/support/privacy">Firebase のプライバシーとセキュリティ</a>と<a href="https://policies.google.com/privacy">Google プライバシー ポリシー</a>でご確認いただけます。本ゲームを削除すると送信は止まります。</p>
 
-    <h2>6. 子どもの個人情報</h2>
-    <p>本ゲームは13歳未満の子どもを主な対象としておらず、開発者はいかなる利用者の個人情報も自ら収集しません。</p>
+    <h2>6. インターネットの利用と第三者への提供</h2>
+    <p>本ゲームは、広告の読み込み、今日のチャレンジのタイムのランキングへの送信、エラー報告と利用統計の送信、設定値の受け取りのためにのみインターネットを使用します。インターネットに接続していなくても、本ゲームはそのまま楽しめます。第3条・第4条・第5条のGoogleのサービスを除き、利用者の情報を第三者に提供することはありません。</p>
 
-    <h2>7. 変更</h2>
+    <h2>7. 子どもの個人情報</h2>
+    <p>本ゲームは13歳未満の子どもを主な対象としておらず、開発者はいかなる利用者からも、その人を特定できる個人情報を収集しません。</p>
+
+    <h2>8. 変更</h2>
     <p>本ポリシーを変更する場合は、このページでお知らせします。</p>
 
-    <h2>8. お問い合わせ</h2>
+    <h2>9. お問い合わせ</h2>
     <p>開発者：Mewlio<br>お問い合わせ：<a href="mailto:mewlio.studio@gmail.com">mewlio.studio@gmail.com</a></p>
   </section>
 </main>
